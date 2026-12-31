@@ -1,0 +1,6 @@
+{
+  "name": "Bloxd Coder",
+  "description": "AI coding assistant trained on the Bloxd.io API to write, validate, and fix World Code and Code Block scripts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
